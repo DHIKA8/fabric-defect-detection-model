@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+pillow
+numpy
+tensorflow-cpu>=2.20
+keras>=3.15

@@ -1,0 +1,21 @@
+{
+  "model": "efficientnetv2b0",
+  "seed": 123,
+  "threshold": 0.2029034942388534,
+  "input": [
+    224,
+    224,
+    3
+  ],
+  "input_range": "0..255 RGB",
+  "output": "p(Hatali), sigmoid",
+  "labels": {
+    "0": "Hatasiz",
+    "1": "Hatali"
+  },
+  "training_data": [
+    "kaggle:ahmettalhasivrikaya/fabric-defect-detection",
+    "fabrid:mendeley vncdwps24r (CC BY 4.0)"
+  ],
+  "external_test": "SimTho/IndustrialTextileDataset"
+}
