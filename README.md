@@ -7,6 +7,7 @@
    - .venv\Scripts\python.exe app.py
 
 <img width="772" height="380" alt="image" src="https://github.com/user-attachments/assets/f030069f-88f1-4f46-aa0f-5448fe7c9011" />
+
 _Gambar diatas adalah isi folder yang benar (pastikan sama setelah menjalankan code diatas)_
 
 Buka http://localhost:7860/ui/. (Paste di browser)
